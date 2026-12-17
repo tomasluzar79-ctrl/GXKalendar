@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#084883">
+<meta name="description" content="GX Kalendář – mobilní plán práce techniků">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="stylesheet" href="style.css">
+<title>GX Kalendář</title>
+</head>
+<body>
+<div class="phone-shell">
+<header class="topbar">
+  <div class="top-inner">
+    <a class="brand" href="#" data-nav="overview" aria-label="GX Kalendář – přehled"><img src="assets/gx-logo.png" alt="GX"><div><strong>GX Kalendář</strong><span>Servis &amp; instalace VZV</span></div></a>
+    <div class="head-actions"><div class="demo-indicator"><i></i> Zkušební režim</div><button class="bell icon-btn" data-nav="notifications" aria-label="Oznámení"><span data-icon="bell"></span><b id="bellCount">2</b></button></div>
+  </div>
+</header>
+<main class="app">
+  <div class="profile-bar">
+    <div class="identity"><div class="avatar">PG</div><div><div class="eyebrow">Pracovní plán</div><h1>Petr Gola</h1><p>Technik</p></div></div>
+    <button class="profile-switch" data-nav="settings" aria-label="Nastavení"><span data-icon="user"></span><span>Nastavení</span></button>
+  </div>
+  <div class="workspace">
+    <section class="primary" id="primary"></section>
+    <aside class="right-panel" id="side"></aside>
+  </div>
+</main>
+<nav class="bottom-nav" aria-label="Hlavní navigace">
+  <div>
+    <button data-nav="overview" class="active"><span data-icon="home"></span><span>Přehled</span></button>
+    <button data-nav="calendar"><span data-icon="calendar"></span><span>Kalendář</span></button>
+    <button data-nav="jobs"><span data-icon="forklift"></span><span>Zakázky</span></button>
+    <button data-nav="notifications"><span data-icon="bell"></span><span>Oznámení</span></button>
+    <button data-nav="settings"><span data-icon="menu"></span><span>Více</span></button>
+  </div>
+</nav>
+</div>
+<dialog id="detailDialog" class="detail-dialog"><div id="detailBody"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>

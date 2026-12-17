@@ -1,0 +1,1 @@
+{"name":"GX Kalendář","short_name":"GX Kalendář","description":"Plán servisu a instalací VZV","lang":"cs","start_url":"./","scope":"./","display":"standalone","background_color":"#f0f5f9","theme_color":"#084883","icons":[{"src":"assets/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"assets/icon-512.png","sizes":"512x512","type":"image/png"}]}
